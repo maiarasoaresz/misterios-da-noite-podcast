@@ -1,0 +1,8 @@
+Repositório base do expert:
+https://github.com/felipeAguiarCode/prompts-for-podcast-generate-by-ia
+
+Template de thumbnail (Figma ou Canva):
+[COLE AQUI O LINK DO SEU TEMPLATE]
+
+Créditos de efeitos sonoros (se usar bibliotecas CC0):
+- Pixabay / Freesound (verifique licenças)
